@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+mlruns/
+artifacts/
+
+*.pkl
+*.joblib
+*.h5
+
+mlflow.db
+
+confusion_matrix.png
+reddit.csv
